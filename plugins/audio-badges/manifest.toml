@@ -1,0 +1,11 @@
+id = "official.audio-badges"
+version = "1.0.0"
+abi = 3
+type = "audio-badges"
+entry = "plugin.so"
+title = "音质标识"
+description = "在歌曲列表显示有损、无损、Hi-Res、DSD 和 Dolby Atmos 标识。"
+license = "Proprietary"
+icon = "icon.png"
+readme = "README.md"
+changelog = "CHANGELOG.md"

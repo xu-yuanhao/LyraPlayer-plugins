@@ -1,0 +1,24 @@
+{
+  "id": "official.audio-badges",
+  "version": "1.0.0",
+  "abi": 3,
+  "entry": "plugin.so",
+  "title": "音质标识",
+  "description": "在歌曲列表显示有损、无损、Hi-Res、DSD 和 Dolby Atmos 标识。",
+  "license": "Proprietary",
+  "icon": "icon.png",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "capability": "audio-badges",
+  "platform": "android",
+  "arch": "arm64-v8a",
+  "package": "official.audio-badges-1.0.0-android-arm64-v8a.zip",
+  "author": "Xu YuanHao",
+  "tags": "音质 无损 Hi-Res DSD Atmos",
+  "urls": [
+    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/3afc58193e86956543e98ee6f1413bf7d4eef9c4/official.audio-badges-1.0.0-android-arm64-v8a.zip",
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/3afc58193e86956543e98ee6f1413bf7d4eef9c4/official.audio-badges-1.0.0-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/3afc58193e86956543e98ee6f1413bf7d4eef9c4/official.audio-badges-1.0.0-android-arm64-v8a.zip"
+  ],
+  "homepage": "https://github.com/xu-yuanhao/LyraPlayer-plugins/tree/main/plugins/audio-badges#readme"
+}
