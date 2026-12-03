@@ -1,0 +1,22 @@
+{
+  "id": "official.pinyin-search",
+  "version": "1.0.0",
+  "abi": 3,
+  "entry": "plugin.so",
+  "title": "拼音搜索与排序",
+  "license": "Proprietary",
+  "description": "为歌曲搜索和排序提供全拼、首字母及常见多音字读音。",
+  "readme": "README.md",
+  "capability": "pinyin-search",
+  "platform": "android",
+  "arch": "arm64-v8a",
+  "homepage": "https://github.com/xu-yuanhao/LyraPlayer-plugins/tree/main/plugins/pinyin-search#readme",
+  "urls": [
+    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/56fc80806d2c4cf94a4acab22e62d6a1e66e242e/official.pinyin-search-1.0.0-android-arm64-v8a.zip",
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/56fc80806d2c4cf94a4acab22e62d6a1e66e242e/official.pinyin-search-1.0.0-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/56fc80806d2c4cf94a4acab22e62d6a1e66e242e/official.pinyin-search-1.0.0-android-arm64-v8a.zip"
+  ],
+  "icon": "icon.png",
+  "changelog": "CHANGELOG.md",
+  "package": "official.pinyin-search-1.0.0-android-arm64-v8a.zip"
+}
