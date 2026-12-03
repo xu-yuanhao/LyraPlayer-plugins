@@ -1,0 +1,9 @@
+id = "official.audio-specs"
+version = "1.0.0"
+abi = 3
+type = "audio-specs"
+entry = "plugin.so"
+title = "音频规格识别"
+description = "读取源音频的采样率、位深、声道和码率，识别 DSD 与 Dolby Atmos。"
+license = "Proprietary"
+readme = "README.md"

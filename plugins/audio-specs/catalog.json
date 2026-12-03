@@ -1,0 +1,22 @@
+{
+  "id": "official.audio-specs",
+  "version": "1.0.0",
+  "abi": 3,
+  "entry": "plugin.so",
+  "title": "音频规格识别",
+  "description": "读取源音频的采样率、位深、声道和码率，识别 DSD 与 Dolby Atmos。",
+  "license": "Proprietary",
+  "readme": "README.md",
+  "capability": "audio-specs",
+  "platform": "android",
+  "arch": "arm64-v8a",
+  "homepage": "https://github.com/xu-yuanhao/LyraPlayer-plugins/tree/main/plugins/audio-specs#readme",
+  "urls": [
+    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/6e39761f179d232e0bb7a2e74334bd0c5202ea76/official.audio-specs-1.0.0-android-arm64-v8a.zip",
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/6e39761f179d232e0bb7a2e74334bd0c5202ea76/official.audio-specs-1.0.0-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/6e39761f179d232e0bb7a2e74334bd0c5202ea76/official.audio-specs-1.0.0-android-arm64-v8a.zip"
+  ],
+  "icon": "icon.png",
+  "changelog": "CHANGELOG.md",
+  "package": "official.audio-specs-1.0.0-android-arm64-v8a.zip"
+}
