@@ -10,9 +10,9 @@
   "tags": "网易云 netease 在线 online 免费 搜索 音乐 播放 解析 cloud music",
   "package": "official.netease-1.1.0-android-arm64-v8a.zip",
   "urls": [
-    "https://github.com/xu-yuanhao/LyraPlayer-plugins/releases/download/netease-v1.1.0/official.netease-1.1.0-android-arm64-v8a.zip",
-    "https://gitlab.com/api/v4/projects/87466640/packages/generic/official.netease/1.1.0/official.netease-1.1.0-android-arm64-v8a.zip",
-    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/releases/download/netease-v1.1.0/official.netease-1.1.0-android-arm64-v8a.zip"
+    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/3060b730b799ddd75d357d395ef690e420859920/official.netease-1.1.0-android-arm64-v8a.zip",
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/3060b730b799ddd75d357d395ef690e420859920/official.netease-1.1.0-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/3060b730b799ddd75d357d395ef690e420859920/official.netease-1.1.0-android-arm64-v8a.zip"
   ],
   "author": "Xu YuanHao",
   "author_url": "https://github.com/xu-yuanhao",

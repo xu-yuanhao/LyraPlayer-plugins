@@ -10,7 +10,9 @@
   "tags": "MusicFree LX Music 澜音 Ceru 音源 搜索 歌单",
   "package": "official.sources-1.0.6-android-arm64-v8a.zip",
   "urls": [
-    "https://github.com/xu-yuanhao/LyraPlayer-plugins/releases/download/sources-v1.0.6/official.sources-1.0.6-android-arm64-v8a.zip"
+    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/3060b730b799ddd75d357d395ef690e420859920/official.sources-1.0.6-android-arm64-v8a.zip",
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/3060b730b799ddd75d357d395ef690e420859920/official.sources-1.0.6-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/3060b730b799ddd75d357d395ef690e420859920/official.sources-1.0.6-android-arm64-v8a.zip"
   ],
   "author": "Xu YuanHao",
   "homepage": "https://github.com/xu-yuanhao/LyraPlayer-plugins/tree/main/plugins/sources",
