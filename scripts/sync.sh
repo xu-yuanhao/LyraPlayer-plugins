@@ -6,3 +6,4 @@ git push origin main
 git push origin --tags
 git push gitlab main
 git push gitlab --tags
+git -c http.proxy= push gitee main

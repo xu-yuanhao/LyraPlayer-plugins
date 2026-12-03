@@ -2,11 +2,16 @@
 """Generate the signed directory from plugin descriptors, never from repository-specific UI rules."""
 import hashlib,json,os,subprocess,base64
 from pathlib import Path
+from urllib.parse import urlsplit
 root=Path(__file__).resolve().parents[1]
 entries=[]
 for descriptor in sorted((root/'plugins').glob('*/catalog.json')):
     entry=json.loads(descriptor.read_text());name=entry.pop('package')
     if '/' in name or '\\' in name:raise ValueError('Package must be a dist filename')
+    hosts={urlsplit(url).hostname for url in entry['urls'] if urlsplit(url).scheme=='https'}
+    for mirror in ({'gitee.com'}, {'github.com','raw.githubusercontent.com'}, {'gitlab.com'}):
+        if hosts.isdisjoint(mirror):
+            raise ValueError(f"{entry['id']}: missing HTTPS download mirror ({sorted(mirror)[0]})")
     archive=root/'dist'/name
     for field in ('readme','changelog'):
         value=entry.get(field,'')
