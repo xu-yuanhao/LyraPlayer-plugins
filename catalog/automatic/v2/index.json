@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "channel": "automatic",
+  "generation": 1,
+  "plugins": [
+    {
+      "id": "official.enhanced-lyrics",
+      "title": "增强歌词格式",
+      "version": "1.0.3",
+      "abi": 3,
+      "platform": "android",
+      "arch": "arm64-v8a",
+      "capability": "enhanced-lyrics",
+      "bytes": 188305,
+      "sha256": "51036faded5f149934d3735116054431af1d87c55fc79bfa6410a99dc702ac3f",
+      "urls": [
+        "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.enhanced-lyrics-1.0.3-android-arm64-v8a.zip",
+        "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.enhanced-lyrics-1.0.3-android-arm64-v8a.zip"
+      ],
+      "homepage": "https://github.com/xu-yuanhao/LyraPlayer-plugins/tree/main/plugins/enhanced-lyrics#readme"
+    },
+    {
+      "id": "official.enrichment",
+      "title": "信息补全",
+      "version": "1.0.1",
+      "abi": 3,
+      "platform": "android",
+      "arch": "arm64-v8a",
+      "capability": "enrichment",
+      "bytes": 180119,
+      "sha256": "4a65c5dfde630b7de697c7969271bdc713c342565f7f130f890878dee232cb8a",
+      "urls": [
+        "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.enrichment-1.0.1-android-arm64-v8a.zip",
+        "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.enrichment-1.0.1-android-arm64-v8a.zip"
+      ],
+      "homepage": "https://github.com/xu-yuanhao/LyraPlayer-plugins/tree/main/plugins/enrichment#readme"
+    },
+    {
+      "id": "official.lyric-effects",
+      "title": "歌词动效",
+      "version": "1.0.0",
+      "abi": 3,
+      "platform": "android",
+      "arch": "arm64-v8a",
+      "capability": "lyric-effects",
+      "bytes": 5900,
+      "sha256": "f856de6fc684fcbfcba39123fc54595f25762b4b95856dc2fb438d19860b58d1",
+      "urls": [
+        "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.lyric-effects-1.0.0-android-arm64-v8a.zip",
+        "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.lyric-effects-1.0.0-android-arm64-v8a.zip"
+      ],
+      "homepage": "https://github.com/xu-yuanhao/LyraPlayer-plugins/tree/main/plugins/lyric-effects#readme"
+    },
+    {
+      "id": "official.lyric-postprocess",
+      "title": "歌词后处理",
+      "version": "1.0.1",
+      "abi": 3,
+      "platform": "android",
+      "arch": "arm64-v8a",
+      "capability": "lyric-postprocess",
+      "bytes": 174268,
+      "sha256": "c872033ede65b3141fe14c9c0de1aacd2f613925feb63b8e15dde6f40f00730f",
+      "urls": [
+        "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.lyric-postprocess-1.0.1-android-arm64-v8a.zip",
+        "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.lyric-postprocess-1.0.1-android-arm64-v8a.zip"
+      ],
+      "homepage": "https://github.com/xu-yuanhao/LyraPlayer-plugins/tree/main/plugins/lyric-postprocess#readme"
+    }
+  ]
+}
