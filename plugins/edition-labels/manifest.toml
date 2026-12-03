@@ -1,0 +1,11 @@
+id = "official.edition-labels"
+version = "1.0.0"
+abi = 3
+type = "edition-labels"
+entry = "plugin.so"
+title = "版本与类型标识"
+license = "Proprietary"
+description = "在播放页将歌名后的现场、伴奏、混音、重制等后缀显示为标签。"
+icon = "icon.png"
+readme = "README.md"
+changelog = "CHANGELOG.md"

@@ -1,0 +1,11 @@
+id = "official.profile-folders"
+version = "1.0.0"
+abi = 3
+type = "profile-folders"
+entry = "plugin.so"
+title = "文件夹分类"
+license = "Proprietary"
+description = "在「我的」中按音乐所在的文件夹浏览歌曲。"
+icon = "icon.png"
+readme = "README.md"
+changelog = "CHANGELOG.md"

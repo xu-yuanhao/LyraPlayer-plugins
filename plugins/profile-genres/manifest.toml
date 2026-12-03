@@ -1,0 +1,11 @@
+id = "official.profile-genres"
+version = "1.0.0"
+abi = 3
+type = "profile-genres"
+entry = "plugin.so"
+title = "流派分类"
+license = "Proprietary"
+description = "在「我的」中按流派浏览曲库。"
+icon = "icon.png"
+readme = "README.md"
+changelog = "CHANGELOG.md"

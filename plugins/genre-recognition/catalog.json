@@ -1,0 +1,22 @@
+{
+  "id": "official.genre-recognition",
+  "version": "1.0.0",
+  "abi": 3,
+  "entry": "plugin.so",
+  "title": "流派识别",
+  "license": "Proprietary",
+  "description": "统一识别音频里的数字流派标记、别名和多流派标签。",
+  "icon": "icon.png",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "capability": "genre-recognition",
+  "platform": "android",
+  "arch": "arm64-v8a",
+  "urls": [
+    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/f0342bd8c7b9e9b4da6910fbc159e11862119284/official.genre-recognition-1.0.0-android-arm64-v8a.zip",
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/f0342bd8c7b9e9b4da6910fbc159e11862119284/official.genre-recognition-1.0.0-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/f0342bd8c7b9e9b4da6910fbc159e11862119284/official.genre-recognition-1.0.0-android-arm64-v8a.zip"
+  ],
+  "homepage": "https://github.com/xu-yuanhao/LyraPlayer-plugins/tree/main/plugins/genre-recognition#readme",
+  "package": "official.genre-recognition-1.0.0-android-arm64-v8a.zip"
+}

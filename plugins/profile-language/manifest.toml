@@ -1,0 +1,11 @@
+id = "official.profile-language"
+version = "1.0.0"
+abi = 3
+type = "profile-language"
+entry = "plugin.so"
+title = "语言分类"
+license = "Proprietary"
+description = "在「我的」中按语言浏览歌曲，优先使用歌词，缺少歌词时参考歌名。"
+icon = "icon.png"
+readme = "README.md"
+changelog = "CHANGELOG.md"

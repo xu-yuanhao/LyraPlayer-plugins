@@ -1,0 +1,11 @@
+id = "official.genre-recognition"
+version = "1.0.0"
+abi = 3
+type = "genre-recognition"
+entry = "plugin.so"
+title = "流派识别"
+license = "Proprietary"
+description = "统一识别音频里的数字流派标记、别名和多流派标签。"
+icon = "icon.png"
+readme = "README.md"
+changelog = "CHANGELOG.md"
