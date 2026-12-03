@@ -1,0 +1,11 @@
+id = "official.listening-chart"
+version = "1.0.0"
+abi = 3
+type = "listening-chart"
+entry = "plugin.so"
+title = "听歌热力图"
+license = "Proprietary"
+author = "Xu YuanHao"
+readme = "README.md"
+changelog = "CHANGELOG.md"
+icon = "icon.png"

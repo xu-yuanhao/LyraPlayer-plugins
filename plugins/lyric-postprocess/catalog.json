@@ -1,0 +1,23 @@
+{
+  "id": "official.lyric-postprocess",
+  "title": "歌词后处理",
+  "version": "1.0.1",
+  "abi": 3,
+  "platform": "android",
+  "arch": "arm64-v8a",
+  "capability": "lyric-postprocess",
+  "description": "识别非规范歌词中的译文、注音、演唱者和伴唱，并将识别出的制作信息显示在音频详情。安装后重新载入歌词生效。",
+  "tags": "歌词 译文 注音 伴唱 制作信息",
+  "package": "official.lyric-postprocess-1.0.1-android-arm64-v8a.zip",
+  "author": "Xu YuanHao",
+  "author_url": "https://github.com/xu-yuanhao",
+  "license": "Proprietary",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "icon": "icon.png",
+  "entry": "plugin.so",
+  "urls": [
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.lyric-postprocess-1.0.1-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.lyric-postprocess-1.0.1-android-arm64-v8a.zip"
+  ]
+}

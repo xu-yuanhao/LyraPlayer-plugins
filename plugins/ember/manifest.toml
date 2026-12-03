@@ -1,0 +1,11 @@
+id = "official.style-ember"
+version = "1.0.0"
+abi = 3
+type = "style.ember"
+entry = "plugin.so"
+title = "Ember"
+author = "Xu YuanHao"
+license = "Proprietary"
+readme = "README.md"
+changelog = "CHANGELOG.md"
+icon = "icon.png"

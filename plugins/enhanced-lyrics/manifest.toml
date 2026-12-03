@@ -1,0 +1,11 @@
+id = "official.enhanced-lyrics"
+version = "1.0.3"
+abi = 3
+type = "enhanced-lyrics"
+entry = "plugin.so"
+title = "增强歌词格式"
+license = "Proprietary"
+author = "Xu YuanHao"
+readme = "README.md"
+changelog = "CHANGELOG.md"
+icon = "icon.png"

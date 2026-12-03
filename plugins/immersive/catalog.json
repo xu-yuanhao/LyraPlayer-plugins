@@ -1,0 +1,23 @@
+{
+  "id": "official.style-immersive",
+  "title": "沉浸",
+  "version": "1.0.2",
+  "abi": 3,
+  "platform": "android",
+  "arch": "arm64-v8a",
+  "capability": "style.immersive",
+  "description": "以大幅封面、歌词和播放进度呈现当前曲目。安装后长按播放界面，选择「沉浸」。",
+  "tags": "播放器样式",
+  "package": "official.style-immersive-1.0.2-android-arm64-v8a.zip",
+  "author": "Xu YuanHao",
+  "author_url": "https://github.com/xu-yuanhao",
+  "license": "Proprietary",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "icon": "icon.png",
+  "entry": "plugin.so",
+  "urls": [
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.style-immersive-1.0.2-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.style-immersive-1.0.2-android-arm64-v8a.zip"
+  ]
+}

@@ -1,0 +1,11 @@
+id = "official.lyric-effects"
+version = "1.0.0"
+abi = 3
+type = "lyric-effects"
+entry = "plugin.so"
+title = "歌词动效"
+license = "Proprietary"
+author = "Xu YuanHao"
+readme = "README.md"
+changelog = "CHANGELOG.md"
+icon = "icon.png"

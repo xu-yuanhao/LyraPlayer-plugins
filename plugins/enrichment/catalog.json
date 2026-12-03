@@ -1,0 +1,23 @@
+{
+  "id": "official.enrichment",
+  "title": "信息补全",
+  "version": "1.0.1",
+  "abi": 3,
+  "platform": "android",
+  "arch": "arm64-v8a",
+  "capability": "enrichment",
+  "description": "为本地歌曲在线补全封面、歌词、艺术家头像和元数据。各项开关位于「设置 → 信息补全」，结果取决于曲目匹配和在线来源。",
+  "tags": "补全 封面 歌词 头像 元数据",
+  "package": "official.enrichment-1.0.1-android-arm64-v8a.zip",
+  "author": "Xu YuanHao",
+  "author_url": "https://github.com/xu-yuanhao",
+  "license": "Proprietary",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "icon": "icon.png",
+  "entry": "plugin.so",
+  "urls": [
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.enrichment-1.0.1-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.enrichment-1.0.1-android-arm64-v8a.zip"
+  ]
+}

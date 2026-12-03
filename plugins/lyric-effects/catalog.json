@@ -1,0 +1,23 @@
+{
+  "id": "official.lyric-effects",
+  "title": "歌词动效",
+  "version": "1.0.0",
+  "abi": 3,
+  "platform": "android",
+  "arch": "arm64-v8a",
+  "capability": "lyric-effects",
+  "description": "为带逐字时间轴的歌词提供逐字点亮、上浮、长音缩放和辉光。高级格式可配合「增强歌词格式」使用。",
+  "tags": "歌词 动效 逐字 辉光",
+  "package": "official.lyric-effects-1.0.0-android-arm64-v8a.zip",
+  "author": "Xu YuanHao",
+  "author_url": "https://github.com/xu-yuanhao",
+  "license": "Proprietary",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "icon": "icon.png",
+  "entry": "plugin.so",
+  "urls": [
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.lyric-effects-1.0.0-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.lyric-effects-1.0.0-android-arm64-v8a.zip"
+  ]
+}

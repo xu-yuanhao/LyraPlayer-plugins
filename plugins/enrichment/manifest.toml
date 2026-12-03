@@ -1,0 +1,11 @@
+id = "official.enrichment"
+version = "1.0.1"
+abi = 3
+type = "enrichment"
+entry = "plugin.so"
+title = "信息补全"
+author = "Xu YuanHao"
+license = "Proprietary"
+readme = "README.md"
+changelog = "CHANGELOG.md"
+icon = "icon.png"

@@ -1,0 +1,23 @@
+{
+  "id": "official.enhanced-lyrics",
+  "title": "增强歌词格式",
+  "version": "1.0.3",
+  "abi": 3,
+  "platform": "android",
+  "arch": "arm64-v8a",
+  "capability": "enhanced-lyrics",
+  "description": "支持 TTML、逐字 LRC、YRC、KRC 和 Lyricify 等歌词格式。安装后重新打开歌词或切换歌曲即可使用。",
+  "tags": "歌词 格式 TTML YRC KRC",
+  "package": "official.enhanced-lyrics-1.0.3-android-arm64-v8a.zip",
+  "author": "Xu YuanHao",
+  "author_url": "https://github.com/xu-yuanhao",
+  "license": "Proprietary",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "icon": "icon.png",
+  "entry": "plugin.so",
+  "urls": [
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.enhanced-lyrics-1.0.3-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/3559eb77ee56c90dfd7d05491127e6bbb17a23cb/official.enhanced-lyrics-1.0.3-android-arm64-v8a.zip"
+  ]
+}

@@ -1,0 +1,11 @@
+id = "official.lyric-postprocess"
+version = "1.0.1"
+abi = 3
+type = "lyric-postprocess"
+entry = "plugin.so"
+title = "歌词后处理"
+license = "Proprietary"
+author = "Xu YuanHao"
+readme = "README.md"
+changelog = "CHANGELOG.md"
+icon = "icon.png"
