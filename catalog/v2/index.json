@@ -55,7 +55,7 @@
       "arch": "arm64-v8a",
       "author": "Xu YuanHao",
       "author_url": "https://github.com/xu-yuanhao",
-      "bytes": 188586,
+      "bytes": 189255,
       "capability": "enrichment",
       "changelog": "# 1.1.3\n\n- 修复 MediaStore 曲目 ID 变更后，命中缓存记录时未将新 ID 持久化写入 `ids`，导致退出重进后曲库列表封面丢失、点击后才重新出现的问题。\n- 列表查询缓存封面时支持按曲目指纹自动回绑并持久化新 ID，无需逐首点击即可在重启后直接显示已缓存封面。\n\n# 1.1.2\n\n- 补齐歌词写入闸门（`allow_lyric`），防止汽水音乐合一详情接口在时长超差时将错版逐字歌词误覆盖准确歌词，并对历史误写记录自动重查。\n- 支持空格分隔的多位中文歌手（如「吕大叶 马子林 陈觅Lynne」）自动拆分为独立歌手以补全各自头像。\n\n# 1.1.1\n\n- 放宽静态封面匹配：当本地专辑名非标准但曲名、歌手与时长精确匹配时仍可补全高清封面（精确专辑名保持最高优先级，动态封面仍要求精确专辑匹配）。\n- 清理 `<unknown>` 等占位符并支持缺歌手标签时自动拆分「歌名 - 歌手」参与搜索与匹配。\n- 内置 KRC / YRC / TTML 逐字歌词识别回退，兼容旧版宿主，并自动对缺失封面或非逐字歌词的历史缓存触发重查。\n\n# 1.1.0\n\n- 接入汽水音乐（Luna）曲目搜索、逐字 KRC/LRC 歌词、高清专辑封面、专辑元数据（流派、发行日期、厂牌、专辑艺术家、曲目号）与艺人头像补全。\n- 支持艺人中英文括号别名匹配与历史缓存增量补全。\n\n# 1.0.1\n\n首次上架。\n",
       "description": "为本地歌曲在线补全封面、歌词、艺术家头像和元数据。各项开关位于「设置 → 信息补全」，结果取决于曲目匹配和在线来源。",
@@ -65,15 +65,15 @@
       "license": "Proprietary",
       "platform": "android",
       "readme": "# 信息补全\n\n为本地歌曲在线补全封面、歌词、艺术家头像和元数据。各项开关位于「设置 → 信息补全」，结果取决于曲目匹配和在线来源。\n\n适用于支持该插件的 ARM64 Android 版 Lyra Player。\n",
-      "sha256": "8c8f97f5a122c452cd4dbf6abb13bd08d57225d370a1682dbd0dffd0f74cf543",
+      "sha256": "5024ee76266c2d6ab6661567ae35a4c2bf594370592977d3ee668c8d345d0a73",
       "tags": "补全 封面 歌词 头像 元数据",
       "title": "信息补全",
       "urls": [
-        "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/1353ba84035de12af45144085de1e6c64a2a4ff8/official.enrichment-1.1.3-android-arm64-v8a.zip",
-        "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/1353ba84035de12af45144085de1e6c64a2a4ff8/official.enrichment-1.1.3-android-arm64-v8a.zip",
-        "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/1353ba84035de12af45144085de1e6c64a2a4ff8/official.enrichment-1.1.3-android-arm64-v8a.zip"
+        "https://raw.githubusercontent.com/Please-call-me-Xu-Zong/LyraPlayer-plugins/64a8739c6d17674e74aee00171ce011e2c13bc76/official.enrichment-1.1.4-android-arm64-v8a.zip",
+        "https://gitlab.com/please-call-me-xu-zong/LyraPlayer-plugins/-/raw/64a8739c6d17674e74aee00171ce011e2c13bc76/official.enrichment-1.1.4-android-arm64-v8a.zip",
+        "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/64a8739c6d17674e74aee00171ce011e2c13bc76/official.enrichment-1.1.4-android-arm64-v8a.zip"
       ],
-      "version": "1.1.3"
+      "version": "1.1.4"
     },
     {
       "abi": 3,
