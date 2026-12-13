@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "channel": "application",
+  "generation": 152,
+  "plugins": [
+    {
+      "id": "com.petehsu.lyraplayer",
+      "title": "Lyra Player",
+      "version": "152",
+      "version_name": "719db5e-dirty",
+      "platform": "android",
+      "arch": "arm64-v8a",
+      "bytes": 738793,
+      "sha256": "e7e0090e7624b3ab133ffdc68af18bdaf8d5efd2cb7115fa1c399ab2ebe00730",
+      "urls": [
+        "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/a3e9f31ac54eaabb5bdba9b72336ac862613001b/LyraPlayer-152.apk",
+        "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/a3e9f31ac54eaabb5bdba9b72336ac862613001b/LyraPlayer-152.apk",
+        "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/a3e9f31ac54eaabb5bdba9b72336ac862613001b/LyraPlayer-152.apk"
+      ]
+    }
+  ]
+}
