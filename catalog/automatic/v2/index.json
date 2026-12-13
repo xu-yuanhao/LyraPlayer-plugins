@@ -1,6 +1,6 @@
 {
   "channel": "automatic",
-  "generation": 18,
+  "generation": 19,
   "plugins": [
     {
       "abi": 3,
@@ -34,7 +34,7 @@
         "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/64a8739c6d17674e74aee00171ce011e2c13bc76/official.enrichment-1.1.4-android-arm64-v8a.zip",
         "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/64a8739c6d17674e74aee00171ce011e2c13bc76/official.enrichment-1.1.4-android-arm64-v8a.zip"
       ],
-      "version": "1.1.5"
+      "version": "1.1.6"
     },
     {
       "abi": 3,
