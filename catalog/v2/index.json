@@ -237,9 +237,9 @@
       "arch": "arm64-v8a",
       "author": "Xu YuanHao",
       "author_url": "https://github.com/xu-yuanhao",
-      "bytes": 175706,
+      "bytes": 175750,
       "capability": "lyric-postprocess",
-      "changelog": "# 1.1.0\n\n- 支持行内双人对唱（如「男：...  女：...」或无前缀承接后接第二声部）自动拆分为同时间戳左右对唱行，并清理连续对唱时的重复说话人标注。\n- 缺失或 `<unknown>` 歌手标签时仍可完整识别 `男：` / `女：` / `合：` 角色对唱与合唱。\n\n# 1.0.1\n\n首次上架。\n",
+      "changelog": "# 1.1.1\n\n- 放宽独立整行括号伴唱与前一句的时间衔接容差（支持 ≤1000ms 的自然换气/节拍空隙），修复 KRC / YRC / TTML 逐字歌词中独立括号和声未被识别为伴唱的问题，同时支持带说话人头标的主句正常挂接伴唱。\n\n# 1.1.0\n\n- 支持行内双人对唱（如「男：...  女：...」或无前缀承接后接第二声部）自动拆分为同时间戳左右对唱行，并清理连续对唱时的重复说话人标注。\n- 缺失或 `<unknown>` 歌手标签时仍可完整识别 `男：` / `女：` / `合：` 角色对唱与合唱。\n\n# 1.0.1\n\n首次上架。\n",
       "description": "识别非规范歌词中的译文、注音、演唱者和伴唱，并将识别出的制作信息显示在音频详情。安装后重新载入歌词生效。",
       "entry": "plugin.so",
       "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAABD0lEQVR42u3bSQ7CMBBEUV+HmWsxz8PFkbJrFpHYIAwhdqfj/i3VvuqJYeUQuPjN93fpc9wObwVR2vhGCKWO/wmh9PFRBC/jPyK4BpjtbuIxAAAAAAAAAABACNPtVTzmb4BHVZmNCoBVBLVPgEUE1a8AAMYQ1H8EATCEkORvcLK5SNt0Mb5tZwBSAmgjpOgLQGoALYRUXbMA5EZI2TMbQE4k1wCpO7wAxuuzaKfp+BwdAOgLQK4OAPQBIGcH8wC5OwBgGUCjwwtgtDqJdmLjtToAYBFAswMAXQJYCAAAAFDfcHkUjwEAAAAAAAAAAOobLA7iKW8vRtwDeEKIvhxzPb50hEavR12PLwmC5+9f7glygOOZd2ibTwAAAABJRU5ErkJggg==",
@@ -247,15 +247,15 @@
       "license": "Proprietary",
       "platform": "android",
       "readme": "# 歌词后处理\n\n识别非规范歌词中的译文、注音、演唱者和伴唱，并将识别出的制作信息显示在音频详情。安装后重新载入歌词生效。\n\n适用于支持该插件的 ARM64 Android 版 Lyra Player。\n",
-      "sha256": "58e72ae44c45f9969c5396d68fda15d5149df3c1010deeca01164d96178813d3",
+      "sha256": "43c8d76a4aafa68d55c5edd1c6c591562521096a8d728cdc8676960521056d90",
       "tags": "歌词 译文 注音 伴唱 制作信息",
       "title": "歌词后处理",
       "urls": [
-        "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/fa093cfb960f2eb66bb4af18dae217c08f21b83f/official.lyric-postprocess-1.1.0-android-arm64-v8a.zip",
-        "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/fa093cfb960f2eb66bb4af18dae217c08f21b83f/official.lyric-postprocess-1.1.0-android-arm64-v8a.zip",
-        "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/fa093cfb960f2eb66bb4af18dae217c08f21b83f/official.lyric-postprocess-1.1.0-android-arm64-v8a.zip"
+        "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/2f2096b1446e627904226534de442c2d7248e10f/official.lyric-postprocess-1.1.1-android-arm64-v8a.zip",
+        "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/2f2096b1446e627904226534de442c2d7248e10f/official.lyric-postprocess-1.1.1-android-arm64-v8a.zip",
+        "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/2f2096b1446e627904226534de442c2d7248e10f/official.lyric-postprocess-1.1.1-android-arm64-v8a.zip"
       ],
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "abi": 3,
