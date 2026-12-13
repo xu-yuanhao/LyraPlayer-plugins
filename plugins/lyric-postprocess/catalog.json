@@ -17,8 +17,10 @@
   "icon": "icon.png",
   "entry": "plugin.so",
   "urls": [
-    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/d87b97d586caa284ec7a176a5608c1b54983dbf1/official.lyric-postprocess-1.1.4-android-arm64-v8a.zip",
-    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/d87b97d586caa284ec7a176a5608c1b54983dbf1/official.lyric-postprocess-1.1.4-android-arm64-v8a.zip",
-    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/d87b97d586caa284ec7a176a5608c1b54983dbf1/official.lyric-postprocess-1.1.4-android-arm64-v8a.zip"
-  ]
+    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/bd087ce5001b9d3f1b9063802ed598c46271fd7b/official.lyric-postprocess-1.1.5-android-arm64-v8a.zip",
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/bd087ce5001b9d3f1b9063802ed598c46271fd7b/official.lyric-postprocess-1.1.5-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/bd087ce5001b9d3f1b9063802ed598c46271fd7b/official.lyric-postprocess-1.1.5-android-arm64-v8a.zip"
+  ],
+  "bytes": 179718,
+  "sha256": "df290e9bf904b73026aeba25fd3590d50e53889298d405c3b1663d4b094b358d"
 }
