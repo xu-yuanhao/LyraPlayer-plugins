@@ -1,7 +1,7 @@
 {
   "id": "official.enrichment",
   "title": "信息补全",
-  "version": "1.1.10",
+  "version": "1.1.11",
   "abi": 3,
   "platform": "android",
   "arch": "arm64-v8a",
@@ -17,10 +17,10 @@
   "icon": "icon.png",
   "entry": "plugin.so",
   "urls": [
-    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/787969c39f9499e6440908aede1d8eb2af8138e6/artifacts/enrichment/official.enrichment-1.1.10-android-arm64-v8a.zip",
-    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/787969c39f9499e6440908aede1d8eb2af8138e6/artifacts/enrichment/official.enrichment-1.1.10-android-arm64-v8a.zip",
-    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/787969c39f9499e6440908aede1d8eb2af8138e6/artifacts/enrichment/official.enrichment-1.1.10-android-arm64-v8a.zip"
+    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/361cecdebf89714c70e06652325de7ffcd51f5e5/artifacts/enrichment/official.enrichment-1.1.11-android-arm64-v8a.zip",
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/361cecdebf89714c70e06652325de7ffcd51f5e5/artifacts/enrichment/official.enrichment-1.1.11-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/361cecdebf89714c70e06652325de7ffcd51f5e5/artifacts/enrichment/official.enrichment-1.1.11-android-arm64-v8a.zip"
   ],
-  "bytes": 194701,
-  "sha256": "7236a72f15500d4750cf6ebea6d24b478b69af6399bb956d6f2d3ce05a7f2da0"
+  "bytes": 194840,
+  "sha256": "a4e779c5a96d6b4396786f8269160365c711c933d57cbe912f9d1569ccd9d602"
 }
