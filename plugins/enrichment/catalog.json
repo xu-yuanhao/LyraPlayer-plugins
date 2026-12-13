@@ -17,8 +17,8 @@
   "icon": "icon.png",
   "entry": "plugin.so",
   "urls": [
-    "https://raw.githubusercontent.com/Please-call-me-Xu-Zong/LyraPlayer-plugins/64a8739c6d17674e74aee00171ce011e2c13bc76/official.enrichment-1.1.4-android-arm64-v8a.zip",
-    "https://gitlab.com/please-call-me-xu-zong/LyraPlayer-plugins/-/raw/64a8739c6d17674e74aee00171ce011e2c13bc76/official.enrichment-1.1.4-android-arm64-v8a.zip",
-    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/64a8739c6d17674e74aee00171ce011e2c13bc76/official.enrichment-1.1.4-android-arm64-v8a.zip"
+    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/64a8739c6d17674e74aee00171ce011e2c13bc76/official.enrichment-1.1.4-android-arm64-v8a.zip",
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/64a8739c6d17674e74aee00171ce011e2c13bc76/official.enrichment-1.1.4-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/64a8739c6d17674e74aee00171ce011e2c13bc76/official.enrichment-1.1.4-android-arm64-v8a.zip"
   ]
 }
