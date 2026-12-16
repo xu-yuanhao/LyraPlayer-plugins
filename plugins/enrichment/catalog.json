@@ -1,14 +1,14 @@
 {
   "id": "official.enrichment",
   "title": "信息补全",
-  "version": "1.1.11",
+  "version": "1.1.12",
   "abi": 3,
   "platform": "android",
   "arch": "arm64-v8a",
   "capability": "enrichment",
   "description": "为本地歌曲在线补全封面、歌词、艺术家头像和元数据。各项开关位于「设置 → 信息补全」，结果取决于曲目匹配和在线来源。",
   "tags": "补全 封面 歌词 头像 元数据",
-  "package": "official.enrichment-1.1.4-android-arm64-v8a.zip",
+  "package": "official.enrichment-1.1.12-android-arm64-v8a.zip",
   "author": "Xu YuanHao",
   "author_url": "https://github.com/xu-yuanhao",
   "license": "Proprietary",
@@ -17,10 +17,10 @@
   "icon": "icon.png",
   "entry": "plugin.so",
   "urls": [
-    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/361cecdebf89714c70e06652325de7ffcd51f5e5/artifacts/enrichment/official.enrichment-1.1.11-android-arm64-v8a.zip",
-    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/361cecdebf89714c70e06652325de7ffcd51f5e5/artifacts/enrichment/official.enrichment-1.1.11-android-arm64-v8a.zip",
-    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/361cecdebf89714c70e06652325de7ffcd51f5e5/artifacts/enrichment/official.enrichment-1.1.11-android-arm64-v8a.zip"
+    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/2d4b683ff9e97e0b3781f440941a4a313eae48c7/artifacts/enrichment/official.enrichment-1.1.12-android-arm64-v8a.zip",
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/2d4b683ff9e97e0b3781f440941a4a313eae48c7/artifacts/enrichment/official.enrichment-1.1.12-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/2d4b683ff9e97e0b3781f440941a4a313eae48c7/artifacts/enrichment/official.enrichment-1.1.12-android-arm64-v8a.zip"
   ],
-  "bytes": 194840,
-  "sha256": "a4e779c5a96d6b4396786f8269160365c711c933d57cbe912f9d1569ccd9d602"
+  "bytes": 194002,
+  "sha256": "65a83bbe68a227f40596e07f7f5a50735a9aca7c2be0b8d32b3381ffe27fb584"
 }
