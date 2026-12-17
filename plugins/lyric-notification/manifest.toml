@@ -1,0 +1,7 @@
+id = "official.lyric-notification"
+version = "1.0.0"
+abi = 3
+type = "lyric-notification"
+entry = "plugin.so"
+title = "歌词通知"
+license = "Proprietary"

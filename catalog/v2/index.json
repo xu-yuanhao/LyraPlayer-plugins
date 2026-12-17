@@ -619,6 +619,31 @@
         "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/6e39761f179d232e0bb7a2e74334bd0c5202ea76/official.audio-specs-1.0.0-android-arm64-v8a.zip"
       ],
       "version": "1.0.0"
+    },
+    {
+      "abi": 3,
+      "arch": "arm64-v8a",
+      "author": "Xu YuanHao",
+      "author_url": "https://github.com/xu-yuanhao",
+      "bytes": 5357,
+      "capability": "lyric-notification",
+      "changelog": "# 1.0.0\n\n首次发布，支持同步歌词和译文。\n",
+      "description": "在通知栏显示当前歌词，有译文时同时显示译文。每次换行更新同一条静默通知。",
+      "entry": "plugin.so",
+      "icon": "data:image/png;base64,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",
+      "id": "official.lyric-notification",
+      "license": "Proprietary",
+      "platform": "android",
+      "readme": "# 歌词通知\n\n在通知栏显示当前歌词，有译文时同时显示译文。每次换行更新同一条静默通知。\n\n手动安装后，请允许 Lyra Player 发送通知，并开启「歌词通知」通知类别。播放带时间轴的歌词时显示，暂停时保留当前句，停止播放时移除。\n",
+      "sha256": "66adb1b1ef52e6203b39b44352398484713b6e2a2392efebd7972e77bdd5b8c1",
+      "tags": "歌词 通知栏 翻译 同步歌词",
+      "title": "歌词通知",
+      "urls": [
+        "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/19dcac359c16b247e49a48ace0d8ce1fd93b075c/artifacts/lyric-notification/official.lyric-notification-1.0.0-android-arm64-v8a.zip",
+        "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/19dcac359c16b247e49a48ace0d8ce1fd93b075c/artifacts/lyric-notification/official.lyric-notification-1.0.0-android-arm64-v8a.zip",
+        "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/19dcac359c16b247e49a48ace0d8ce1fd93b075c/artifacts/lyric-notification/official.lyric-notification-1.0.0-android-arm64-v8a.zip"
+      ],
+      "version": "1.0.0"
     }
   ],
   "schema": 1
