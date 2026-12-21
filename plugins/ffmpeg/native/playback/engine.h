@@ -71,7 +71,7 @@ private:
     void release_writer(bool keep);
     bool discard_pending(lyra::audio::Stream* stream);
     void close_stream();
-    void feed(const int16_t* src, int count, int64_t frame_us, double speed=1);
+    void feed(const float* src, int count, int64_t frame_us, double speed=1);
     void wait_for_drain();
     void maybe_start();
     void publish_lyrics(std::string text);

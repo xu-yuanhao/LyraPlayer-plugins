@@ -1,3 +1,7 @@
+## 1.1.1
+
+- 使用最新插件接口重新构建，适配新版 Lyra Player。
+
 # 1.1.0
 
 - 传输整体切换到 `interface.music.163.com` 现行路由：搜索与详情、歌词走普通 form POST，直链走匿名 eapi（`player/url/v1`，AES-128-ECB），退役旧 `music.163.com` GET 爬取与外链跟随。

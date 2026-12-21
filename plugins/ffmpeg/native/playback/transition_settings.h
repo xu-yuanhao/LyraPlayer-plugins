@@ -14,7 +14,7 @@ inline bool audio_transition_valid(const AudioTransitionSettings &s){
 }
 // Linear fade of the outgoing decode into the incoming one. Linear keeps the
 // sum at full scale for correlated material, so no limiter is involved.
-inline void audio_crossfade(int16_t *incoming,const int16_t *outgoing,int frames,
+inline void audio_crossfade(float *incoming,const float *outgoing,int frames,
                             int64_t blended,int64_t total){
     if(total<1)total=1;
     for(int i=0;i<frames;++i){
@@ -24,10 +24,7 @@ inline void audio_crossfade(int16_t *incoming,const int16_t *outgoing,int frames
         for(int c=0;c<2;++c){
             double value=double(incoming[i*2+c])*weight;
             if(outgoing)value+=double(outgoing[i*2+c])*(1.-weight);
-            long rounded=std::lround(value);
-            if(rounded<-32768)rounded=-32768;
-            if(rounded>32767)rounded=32767;
-            incoming[i*2+c]=int16_t(rounded);
+            incoming[i*2+c]=float(value);
         }
     }
 }

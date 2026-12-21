@@ -55,13 +55,13 @@ Result write(Stream* s,const void* bytes,int count,int64_t){
     int n=std::min({count,room,256});
     if(!n){lock.unlock();std::this_thread::sleep_for(std::chrono::milliseconds(1));return 0;}
     if(!mapped && s->written-s->start_written>=1024){
-        auto* pcm=static_cast<const int16_t*>(bytes);
-        int64_t source=int64_t(pcm[1])*30000+pcm[0]+15000;
+        auto* pcm=static_cast<const float*>(bytes);
+        int64_t source=int64_t(pcm[1]*32768)*30000+pcm[0]*32768+15000;
         pcm_delta=source-s->written;mapped=true;
     }
-    if(watch_mix){auto *pcm=static_cast<const int16_t*>(bytes);for(int i=0;i<n;++i)if(std::abs(int(pcm[i*2]))>100 && std::abs(int(pcm[i*2+1]))>100)++mixed_frames;}
-    if(watch_pitch){auto *pcm=static_cast<const int16_t*>(bytes);for(int i=0;i<n;++i){bool positive=pcm[i*2]>=0;if(positive && !pitch_positive)++pitch_crossings;pitch_positive=positive;}pitch_frames+=n;}
-    if(watch_gain){auto *pcm=static_cast<const int16_t*>(bytes);int peak=gain_peak;for(int i=0;i<n*2;++i)peak=std::max(peak,std::abs(int(pcm[i])));gain_peak=peak;}
+    if(watch_mix){auto *pcm=static_cast<const float*>(bytes);for(int i=0;i<n;++i)if(std::abs(int(pcm[i*2]*32768))>100 && std::abs(int(pcm[i*2+1]*32768))>100)++mixed_frames;}
+    if(watch_pitch){auto *pcm=static_cast<const float*>(bytes);for(int i=0;i<n;++i){bool positive=pcm[i*2]>=0;if(positive && !pitch_positive)++pitch_crossings;pitch_positive=positive;}pitch_frames+=n;}
+    if(watch_gain){auto *pcm=static_cast<const float*>(bytes);int peak=gain_peak;for(int i=0;i<n*2;++i)peak=std::max(peak,std::abs(int(pcm[i]*32768)));gain_peak=peak;}
     s->written+=n;return n;
 }
 Result timestamp(Stream* s,int64_t* frame,int64_t* stamp){std::lock_guard<std::mutex> lock(s->mutex);if(s->state!=Started)return ErrorInvalidState;*frame=played(s);*stamp=ns();return Ok;}

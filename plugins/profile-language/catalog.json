@@ -1,6 +1,6 @@
 {
   "id": "official.profile-language",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "abi": 3,
   "entry": "plugin.so",
   "title": "语言分类",
@@ -13,10 +13,10 @@
   "platform": "android",
   "arch": "arm64-v8a",
   "urls": [
-    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/f0342bd8c7b9e9b4da6910fbc159e11862119284/official.profile-language-1.0.0-android-arm64-v8a.zip",
-    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/f0342bd8c7b9e9b4da6910fbc159e11862119284/official.profile-language-1.0.0-android-arm64-v8a.zip",
-    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/f0342bd8c7b9e9b4da6910fbc159e11862119284/official.profile-language-1.0.0-android-arm64-v8a.zip"
+    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/ac82367c68910c7e76dd0a3b8dd613fc832899cf/official.profile-language-1.0.1-android-arm64-v8a.zip",
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/ac82367c68910c7e76dd0a3b8dd613fc832899cf/official.profile-language-1.0.1-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/ac82367c68910c7e76dd0a3b8dd613fc832899cf/official.profile-language-1.0.1-android-arm64-v8a.zip"
   ],
   "homepage": "https://github.com/xu-yuanhao/LyraPlayer-plugins/tree/main/plugins/profile-language#readme",
-  "package": "official.profile-language-1.0.0-android-arm64-v8a.zip"
+  "package": "official.profile-language-1.0.1-android-arm64-v8a.zip"
 }

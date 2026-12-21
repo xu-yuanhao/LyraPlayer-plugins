@@ -15,3 +15,21 @@ typedef struct LyraMediaActionsV3 {
  void *user;
  int (*request)(void *,const LyraMessageV3 *,LyraReplyV3 *);
 } LyraMediaActionsV3;
+// PREVIEW reads the neighboring occurrence without advancing playback.
+// Input: I64 DELTA (-1, 0 for current, or +1). Reply: UTF8 TITLE and ARTIST (including
+// terminators) and I64 COVER_KEY.
+enum { LYRA_MEDIA_ACTION_PREVIEW = 3 };
+enum {
+    LYRA_MEDIA_ACTION_DELTA = 3,
+    LYRA_MEDIA_ACTION_TITLE = 4,
+    LYRA_MEDIA_ACTION_ARTIST = 5,
+    LYRA_MEDIA_ACTION_COVER_KEY = 6
+};
+// Optional I64 PRELOAD_COVER = 1 schedules artwork for this occurrence.
+enum { LYRA_MEDIA_ACTION_PRELOAD_COVER = 7 };
+// Optional I64 COVER_SIZE requests a side in pixels with PRELOAD_COVER.
+// COVER_KEY may identify a cached preview of this occurrence when ready.
+enum { LYRA_MEDIA_ACTION_COVER_SIZE = 8 };
+
+// Optional UTF8 reply: cached plain lyrics for the preview occurrence.
+enum { LYRA_MEDIA_ACTION_PREVIEW_LYRICS = 9 };

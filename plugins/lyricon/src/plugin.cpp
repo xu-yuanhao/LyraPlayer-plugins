@@ -234,7 +234,7 @@ int init(const LyraHostV3 *h){
 }
 extern "C" __attribute__((visibility("default"))) int lyra_plugin_init(const LyraHostV3 *h,LyraPluginV3 *out){
     if(!h || h->size!=sizeof(*h) || h->abi!=LYRA_PLUGIN_ABI || !h->query_interface || !out)return -1;
-    *out={};out->size=sizeof(*out);out->abi=LYRA_PLUGIN_ABI;out->id="official.lyricon";out->kind="lyricon-provider";out->version="1.1.1";
+    *out={};out->size=sizeof(*out);out->abi=LYRA_PLUGIN_ABI;out->id="official.lyricon";out->kind="lyricon-provider";out->version="1.1.2";
     out->query_interface=[](const LyraHostV3*,uint32_t id,uint32_t version,uint32_t size)->const void*{
         if (instance && id==LYRA_INTERFACE_SETTINGS_PAGE &&
             version==LYRA_INTERFACE_VERSION && size==sizeof(LyraSettingsPageV3))

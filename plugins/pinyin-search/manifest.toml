@@ -1,5 +1,5 @@
 id = "official.pinyin-search"
-version = "1.0.0"
+version = "1.0.1"
 abi = 3
 type = "pinyin-search"
 entry = "plugin.so"

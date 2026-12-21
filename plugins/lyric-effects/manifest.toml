@@ -1,5 +1,5 @@
 id = "official.lyric-effects"
-version = "1.0.0"
+version = "1.0.4"
 abi = 3
 type = "lyric-effects"
 entry = "plugin.so"

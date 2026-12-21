@@ -1,5 +1,5 @@
 id = "official.edition-labels"
-version = "1.0.0"
+version = "1.0.1"
 abi = 3
 type = "edition-labels"
 entry = "plugin.so"

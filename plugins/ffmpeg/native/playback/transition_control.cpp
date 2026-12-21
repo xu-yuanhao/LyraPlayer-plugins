@@ -3,6 +3,7 @@
 #include <array>
 #include <cstring>
 #include <chrono>
+bool decode_audio_clip(int,int64_t,int64_t,std::vector<int16_t>&);
 namespace {
 const LyraFieldRuleV3 rules[]={
  {LYRA_TRANSITION_ENABLED,LYRA_FIELD_I64},
@@ -16,6 +17,22 @@ int AudioTransitionControl::request(void *user,const LyraMessageV3 *message,Lyra
  reply->field_count=0;reply->status=LYRA_MESSAGE_INVALID;
  if(!message || message->size!=sizeof(*message))return reply->status;
  auto &self=*static_cast<AudioTransitionControl*>(user);
+ if(message->operation==LYRA_TRANSITION_DECODE_CLIP){
+  const LyraFieldRuleV3 schema[]={{LYRA_CLIP_FD,LYRA_FIELD_I64},{LYRA_CLIP_START_MS,LYRA_FIELD_I64},{LYRA_CLIP_DURATION_MS,LYRA_FIELD_I64}};
+  if(lyra_message_fields(message,schema,std::size(schema))<0 || !reply->capacity || !reply->fields)return reply->status;
+  int64_t fd=-1,start=-1,span=0;
+  for(uint32_t i=0;i<message->field_count;i++){
+   auto &f=message->fields[i];
+   if(f.tag==LYRA_CLIP_FD)std::memcpy(&fd,f.data,sizeof(fd));
+   if(f.tag==LYRA_CLIP_START_MS)std::memcpy(&start,f.data,sizeof(start));
+   if(f.tag==LYRA_CLIP_DURATION_MS)std::memcpy(&span,f.data,sizeof(span));
+  }
+  if(fd<0 || fd>INT32_MAX || start<0 || start>INT64_MAX/1000 || span<=0 || span>10000 ||
+     !decode_audio_clip(int(fd),start,span,self.clip_))return reply->status;
+  reply->fields[0]={LYRA_CLIP_PCM,LYRA_FIELD_BYTES,0,uint32_t(self.clip_.size()*sizeof(int16_t)),self.clip_.data()};
+  reply->field_count=1;
+  return reply->status=LYRA_MESSAGE_OK;
+ }
  if(message->operation==LYRA_TRANSITION_OUTPUT_GAIN){
   const LyraFieldRuleV3 gain_rules[]={{LYRA_TRANSITION_OUTPUT_LEVEL,LYRA_FIELD_F64},{LYRA_TRANSITION_OUTPUT_RAMP_MS,LYRA_FIELD_F64}};
   if(lyra_message_fields(message,gain_rules,std::size(gain_rules))<0)return reply->status;

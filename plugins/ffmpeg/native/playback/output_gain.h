@@ -28,10 +28,10 @@ public:
         }
         return current_!=1.f || remaining_>0;
     }
-    void apply(const int16_t *src,int16_t *dst,int frames) const {
+    void apply(const float *src,float *dst,int frames) const {
         for(int i=0;i<frames;++i){
             float gain=current_+step_*std::min(i+1,remaining_);
-            for(int channel=0;channel<channels;++channel)dst[i*channels+channel]=int16_t(src[i*channels+channel]*gain);
+            for(int channel=0;channel<channels;++channel)dst[i*channels+channel]=float(src[i*channels+channel]*gain);
         }
     }
     void consume(int frames) {

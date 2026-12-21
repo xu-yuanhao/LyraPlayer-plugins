@@ -1,18 +1,18 @@
 {
   "id": "official.superlyric",
   "title": "SuperLyric 歌词连接",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "abi": 3,
   "platform": "android",
   "arch": "arm64-v8a",
   "capability": "superlyric-provider",
   "description": "通过 SuperLyric 4.x 发送完整歌词、逐字时间、译文和注音；需要已激活的 SuperLyric 服务与声明兼容的 Lyra 新版本。",
   "tags": "SuperLyric 歌词 状态栏 逐字 译文 注音",
-  "package": "official.superlyric-1.0.0-android-arm64-v8a.zip",
+  "package": "official.superlyric-1.0.1-android-arm64-v8a.zip",
   "urls": [
-    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/3060b730b799ddd75d357d395ef690e420859920/official.superlyric-1.0.0-android-arm64-v8a.zip",
-    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/3060b730b799ddd75d357d395ef690e420859920/official.superlyric-1.0.0-android-arm64-v8a.zip",
-    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/3060b730b799ddd75d357d395ef690e420859920/official.superlyric-1.0.0-android-arm64-v8a.zip"
+    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/ac82367c68910c7e76dd0a3b8dd613fc832899cf/official.superlyric-1.0.1-android-arm64-v8a.zip",
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/ac82367c68910c7e76dd0a3b8dd613fc832899cf/official.superlyric-1.0.1-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/ac82367c68910c7e76dd0a3b8dd613fc832899cf/official.superlyric-1.0.1-android-arm64-v8a.zip"
   ],
   "author": "Xu YuanHao",
   "author_url": "https://github.com/xu-yuanhao",

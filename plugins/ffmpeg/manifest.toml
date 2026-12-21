@@ -1,5 +1,5 @@
 id = "official.ffmpeg"
-version = "1.4.9"
+version = "1.4.11"
 abi = 3
 type = "playback"
 entry = "plugin.so"

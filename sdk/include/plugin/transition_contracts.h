@@ -96,3 +96,9 @@ enum {LYRA_TRANSITION_FULL_CHROMA_LOW_HZ=319,LYRA_TRANSITION_FULL_CHROMA_HIGH_HZ
 // Optional master output envelope; independent of track transitions.
 enum {LYRA_TRANSITION_OUTPUT_GAIN=10};
 enum {LYRA_TRANSITION_OUTPUT_LEVEL=400,LYRA_TRANSITION_OUTPUT_RAMP_MS=401};
+
+// Worker-only, independent of playback. Borrowed source fd, start and duration
+// in ms. Reply is interleaved stereo signed PCM16 at 48 kHz, borrowed until
+// the next clip request. Older providers return unsupported.
+enum {LYRA_TRANSITION_DECODE_CLIP=11};
+enum {LYRA_CLIP_FD=410,LYRA_CLIP_START_MS=411,LYRA_CLIP_DURATION_MS=412,LYRA_CLIP_PCM=413};

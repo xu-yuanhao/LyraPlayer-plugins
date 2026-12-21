@@ -1,8 +1,10 @@
 #pragma once
 #include "message_contracts.h"
 // First-class host network, loopback-listener and inbound-link services for
-// plugins. All calls run on the registry owner (frame) thread; jobs execute on
-// host worker threads. request/poll/cancel follow the media-resource pattern:
+// plugins. Obtain the interface on the frame thread. REQUEST, POLL and CANCEL
+// may also run on a plugin worker joined before shutdown. Other operations are
+// frame-thread only. Reply field data are borrowed until the next call on that
+// thread. REQUEST/POLL/CANCEL follow the media-resource pattern:
 // a job id is returned, POLL reports state, the body arrives as an owned fd
 // that the caller reads and closes. Nothing here is specific to any plugin;
 // cache sizes, timeouts and body limits are chosen per request by the caller.

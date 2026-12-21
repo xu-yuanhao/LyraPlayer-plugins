@@ -14,6 +14,7 @@ enum {
     LYRA_ENRICHMENT_PROVIDER_PUMP,
     LYRA_ENRICHMENT_CACHED_COVER, // TRACK_ID in, COVER_FILE out; frame thread only
     LYRA_ENRICHMENT_CACHED_AVATAR, // TRACK_ID (avatar key) in, AVATAR_FILE out; frame thread only
+    LYRA_ENRICHMENT_CACHED_META, // TRACK_ID (+TITLE/ARTIST/ALBUM) in, GENRE/ARTIST/ALBUM out; frame thread only
 };
 enum {
     LYRA_ENRICHMENT_OCCURRENCE = 1, // HANDLE
@@ -39,6 +40,8 @@ enum {
     LYRA_ENRICHMENT_TRACK_ID, // I64, optional second CURRENT field
     LYRA_ENRICHMENT_ARTIST, // UTF8, enriched performer when local tag is missing/<unknown>
     LYRA_ENRICHMENT_ALBUM,  // UTF8, enriched album when local tag is missing/<unknown>
+    LYRA_ENRICHMENT_TITLE,  // UTF8, track title for cached metadata lookup
+    LYRA_ENRICHMENT_DURATION_MS, // I64, track duration in ms for cached metadata fingerprint
 };
 // TRANSFORM also works on an attached plugin worker. Copy the returned
 // bytes before another TRANSFORM on the same thread. JSON_READ produces a

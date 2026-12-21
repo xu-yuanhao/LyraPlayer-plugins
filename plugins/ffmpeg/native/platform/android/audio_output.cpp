@@ -16,7 +16,7 @@ Stream* open(int preferred,const AudioOutputSettings& settings,ErrorCallback cal
     auto usage=reinterpret_cast<SetAttr>(dlsym(RTLD_DEFAULT,"AAudioStreamBuilder_setUsage"));auto content=reinterpret_cast<SetAttr>(dlsym(RTLD_DEFAULT,"AAudioStreamBuilder_setContentType"));
     for(int r=0;r<count;++r)for(auto mode:modes) {
         AAudioStreamBuilder* b=nullptr;if(AAudio_createStreamBuilder(&b)!=AAUDIO_OK||!b)continue;
-        AAudioStreamBuilder_setDirection(b,AAUDIO_DIRECTION_OUTPUT);AAudioStreamBuilder_setFormat(b,AAUDIO_FORMAT_PCM_I16);AAudioStreamBuilder_setChannelCount(b,2);
+        AAudioStreamBuilder_setDirection(b,AAUDIO_DIRECTION_OUTPUT);AAudioStreamBuilder_setFormat(b,AAUDIO_FORMAT_PCM_FLOAT);AAudioStreamBuilder_setChannelCount(b,2);
         AAudioStreamBuilder_setSampleRate(b,rates[r]);AAudioStreamBuilder_setSharingMode(b,AAUDIO_SHARING_MODE_SHARED);AAudioStreamBuilder_setPerformanceMode(b,mode);
         if(usage)usage(b,AAUDIO_USAGE_MEDIA);if(content)content(b,AAUDIO_CONTENT_TYPE_MUSIC);
         if(settings.capacity_ms>0)AAudioStreamBuilder_setBufferCapacityInFrames(b,rates[r]*settings.capacity_ms/1000);

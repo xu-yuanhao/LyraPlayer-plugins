@@ -1,5 +1,5 @@
 id = "official.superlyric"
-version = "1.0.0"
+version = "1.0.1"
 abi = 3
 type = "superlyric-provider"
 entry = "plugin.so"

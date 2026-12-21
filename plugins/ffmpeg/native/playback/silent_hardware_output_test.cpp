@@ -19,7 +19,7 @@ Stream* open(int preferred,const AudioOutputSettings& settings,ErrorCallback cal
     auto usage=reinterpret_cast<SetAttr>(dlsym(RTLD_DEFAULT,"AAudioStreamBuilder_setUsage"));auto content=reinterpret_cast<SetAttr>(dlsym(RTLD_DEFAULT,"AAudioStreamBuilder_setContentType"));
     for(int r=0;r<count;++r)for(auto mode:modes) {
         AAudioStreamBuilder* b=nullptr;if(AAudio_createStreamBuilder(&b)!=AAUDIO_OK||!b)continue;
-        AAudioStreamBuilder_setDirection(b,AAUDIO_DIRECTION_OUTPUT);AAudioStreamBuilder_setFormat(b,AAUDIO_FORMAT_PCM_I16);AAudioStreamBuilder_setChannelCount(b,2);
+        AAudioStreamBuilder_setDirection(b,AAUDIO_DIRECTION_OUTPUT);AAudioStreamBuilder_setFormat(b,AAUDIO_FORMAT_PCM_FLOAT);AAudioStreamBuilder_setChannelCount(b,2);
         AAudioStreamBuilder_setSampleRate(b,rates[r]);AAudioStreamBuilder_setSharingMode(b,AAUDIO_SHARING_MODE_SHARED);AAudioStreamBuilder_setPerformanceMode(b,mode);
         if(usage)usage(b,AAUDIO_USAGE_MEDIA);if(content)content(b,AAUDIO_CONTENT_TYPE_MUSIC);
         if(settings.capacity_ms>0)AAudioStreamBuilder_setBufferCapacityInFrames(b,rates[r]*settings.capacity_ms/1000);
@@ -49,6 +49,6 @@ Result start(Stream* s){return AAudioStream_requestStart(s->handle);}
 Result pause(Stream* s){return AAudioStream_requestPause(s->handle);}
 Result flush(Stream* s){return AAudioStream_requestFlush(s->handle);}
 Result stop(Stream* s){return AAudioStream_requestStop(s->handle);}
-Result write(Stream* s,const void*,int frames,int64_t timeout){int16_t silence[4096*2]{};int count=std::min(frames,4096);auto result=AAudioStream_write(s->handle,silence,count,timeout);real_xruns=std::max(real_xruns.load(),AAudioStream_getXRunCount(s->handle));return result;}
+Result write(Stream* s,const void*,int frames,int64_t timeout){float silence[4096*2]{};int count=std::min(frames,4096);auto result=AAudioStream_write(s->handle,silence,count,timeout);real_xruns=std::max(real_xruns.load(),AAudioStream_getXRunCount(s->handle));return result;}
 Result timestamp(Stream* s,int64_t* frame,int64_t* ns){auto rc=AAudioStream_getTimestamp(s->handle,CLOCK_MONOTONIC,frame,ns);probe_result=rc;probe_frame=*frame;probe_stamp=*ns;probe_written=AAudioStream_getFramesWritten(s->handle);probe_read=AAudioStream_getFramesRead(s->handle);return rc;}
 }

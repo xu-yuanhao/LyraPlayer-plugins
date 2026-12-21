@@ -7,7 +7,7 @@ extern "C" void *FN(_create)(int rate, AudioFeatureSettings settings) {
     history->reset(rate, settings);
     return history;
 }
-extern "C" void FN(_feed)(void *history, const int16_t *samples, int count, int64_t media, int64_t output) {
+extern "C" void FN(_feed)(void *history, const float *samples, int count, int64_t media, int64_t output) {
     static_cast<AudioFeatureHistory *>(history)->feed(samples, count, media, output);
 }
 extern "C" void FN(_sample)(void *history, int64_t at, bool output, AudioFeatures *value, bool *ready) {

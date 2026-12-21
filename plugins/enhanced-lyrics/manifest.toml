@@ -1,5 +1,5 @@
 id = "official.enhanced-lyrics"
-version = "1.0.3"
+version = "1.0.4"
 abi = 3
 type = "enhanced-lyrics"
 entry = "plugin.so"

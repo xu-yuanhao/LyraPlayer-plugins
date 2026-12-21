@@ -1,4 +1,5 @@
 #pragma once
+#include <vector>
 #include "playback/transition_settings.h"
 #include "plugin/transition_contracts.h"
 #include <mutex>
@@ -10,6 +11,7 @@ public:
     const LyraAudioTransitionV3 *interface()const{return &api_;}
     AudioTransitionSettings settings()const{std::lock_guard<std::mutex> lock(mutex_);return settings_;}
 private:
+    std::vector<int16_t> clip_;
     static int request(void *,const LyraMessageV3 *,LyraReplyV3 *);
     mutable std::mutex mutex_;
     AudioTransitionSettings settings_;

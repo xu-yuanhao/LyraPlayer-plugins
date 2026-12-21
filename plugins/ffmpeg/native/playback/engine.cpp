@@ -108,7 +108,7 @@ struct SystemDecode {
     AVPacket *pkt=nullptr;AVFrame *frame=nullptr;SwrContext *swr=nullptr;
     int swr_rate=0,swr_format=-1,swr_output=0;AVChannelLayout swr_layout{};
     lyra::audio::FlacGap leading_gap;
-    size_t stereo_pos=0,prepared_pos=0;std::vector<int16_t> prepared,stereo;
+    size_t stereo_pos=0,prepared_pos=0;std::vector<float> prepared,stereo;
     ~SystemDecode(){
         if(ctx)avcodec_free_context(&ctx);if(frame)av_frame_free(&frame);if(pkt)av_packet_free(&pkt);
         if(fmt)avformat_close_input(&fmt);if(avio){av_freep(&avio->buffer);avio_context_free(&avio);}
@@ -190,7 +190,7 @@ struct SystemDecode {
                 bool same=swr && swr_rate==frame->sample_rate && swr_format==frame->format && swr_output==output_rate && !av_channel_layout_compare(&swr_layout,&frame->ch_layout);
                 if(!same){
                     if(swr)swr_free(&swr);av_channel_layout_uninit(&swr_layout);AVChannelLayout layout=AV_CHANNEL_LAYOUT_STEREO;
-                    if(swr_alloc_set_opts2(&swr,&layout,AV_SAMPLE_FMT_S16,output_rate,&frame->ch_layout,AVSampleFormat(frame->format),frame->sample_rate,0,nullptr)<0 || !swr || swr_init(swr)<0 || av_channel_layout_copy(&swr_layout,&frame->ch_layout)<0){av_frame_unref(frame);return -1;}
+                    if(swr_alloc_set_opts2(&swr,&layout,AV_SAMPLE_FMT_FLT,output_rate,&frame->ch_layout,AVSampleFormat(frame->format),frame->sample_rate,0,nullptr)<0 || !swr || swr_init(swr)<0 || av_channel_layout_copy(&swr_layout,&frame->ch_layout)<0){av_frame_unref(frame);return -1;}
                     swr_rate=frame->sample_rate;swr_format=frame->format;swr_output=output_rate;
                 }
                 int count=swr_get_out_samples(swr,frame->nb_samples);if(count<0 || count>(1<<20)){av_frame_unref(frame);return -1;}stereo.resize(size_t(count)*2);
@@ -215,11 +215,11 @@ struct SystemDecode {
             if(rc<0)return -1;
         }
     }
-    int pull(int16_t *dst,int frames,int output_rate,const std::atomic<bool> &cancel){
+    int pull(float *dst,int frames,int output_rate,const std::atomic<bool> &cancel){
         int got=0;
         while(got<frames && !cancel.load()){
-            if(prepared_pos<prepared.size()){size_t n=std::min(size_t((frames-got)*2),prepared.size()-prepared_pos);memcpy(dst+got*2,prepared.data()+prepared_pos,n*sizeof(int16_t));prepared_pos+=n;got+=int(n/2);continue;}
-            if(stereo_pos<stereo.size()){size_t n=std::min(size_t((frames-got)*2),stereo.size()-stereo_pos);memcpy(dst+got*2,stereo.data()+stereo_pos,n*sizeof(int16_t));stereo_pos+=n;got+=int(n/2);continue;}
+            if(prepared_pos<prepared.size()){size_t n=std::min(size_t((frames-got)*2),prepared.size()-prepared_pos);memcpy(dst+got*2,prepared.data()+prepared_pos,n*sizeof(float));prepared_pos+=n;got+=int(n/2);continue;}
+            if(stereo_pos<stereo.size()){size_t n=std::min(size_t((frames-got)*2),stereo.size()-stereo_pos);memcpy(dst+got*2,stereo.data()+stereo_pos,n*sizeof(float));stereo_pos+=n;got+=int(n/2);continue;}
             int result=read(output_rate);if(result<0)return -1;if(result==0)break;
         }
         delivered_frames+=got;return got;
@@ -277,12 +277,12 @@ struct EngineTransition {
         mix_frames=std::max<int64_t>(1,int64_t(rate*job->blend_ms/1000));mix_at=0;
         lyra_log(LyraLogInfo,"Lyra","transition begin crossfade duration_ms=%g",double(mix_frames)*1000/rate);
     }
-    int render(SystemDecode &source,int16_t *out,int frames,const std::atomic<bool> &cancel){
+    int render(SystemDecode &source,float *out,int frames,const std::atomic<bool> &cancel){
         return source.pull(out,frames,rate,cancel);
     }
-    void mix(int16_t *incoming,int frames,const std::atomic<bool> &cancel){
+    void mix(float *incoming,int frames,const std::atomic<bool> &cancel){
         if(!outgoing)return;
-        int16_t old[256*2]{};int n=outgoing->pull(old,frames,rate,cancel);if(n<0)n=0;
+        float old[256*2]{};int n=outgoing->pull(old,frames,rate,cancel);if(n<0)n=0;
         audio_crossfade(incoming,n>0?old:nullptr,frames,mix_at,mix_frames);
         mix_at+=frames;
         if(mix_at>=mix_frames){outgoing.reset();mixing=false;changed.notify_all();}
@@ -739,7 +739,7 @@ void Engine::set_screen_query(int (*fn)(void*), void* user) {
     screen_query_ = fn;
     screen_query_user_ = user;
 }
-void Engine::feed(const int16_t *src, int count, int64_t frame_us, double speed) {
+void Engine::feed(const float *src, int count, int64_t frame_us, double speed) {
     if (count < 2 || src == nullptr)
         return;
     if (seek_ms_.load(std::memory_order_acquire) >= 0 || stop_.load(std::memory_order_acquire))
@@ -792,9 +792,9 @@ void Engine::feed(const int16_t *src, int count, int64_t frame_us, double speed)
         lyra::audio::Stream *stream = stream_.load(std::memory_order_acquire);
         if (stream == nullptr)
             return;
-        const int16_t *ptr = src + off * 2;
+        const float *ptr = src + off * 2;
         int chunk = frames - off;
-        int16_t faded[256 * 2];
+        float faded[256 * 2];
         int left = fade_left_.load(std::memory_order_relaxed);
         int faded_frames = 0;
         if (left > 0) {
@@ -811,8 +811,8 @@ void Engine::feed(const int16_t *src, int count, int64_t frame_us, double speed)
                     gain = 0;
                 if (gain > total)
                     gain = total;
-                faded[i * 2] = (int16_t)((int32_t)ptr[i * 2] * gain / total);
-                faded[i * 2 + 1] = (int16_t)((int32_t)ptr[i * 2 + 1] * gain / total);
+                faded[i * 2] = (ptr[i * 2] * gain / total);
+                faded[i * 2 + 1] = (ptr[i * 2 + 1] * gain / total);
             }
             ptr = faded;
             chunk = use;
@@ -1074,7 +1074,7 @@ void Engine::decode_main() {
                     if(transition_pending_.load()){timespec delay{0,1000000};nanosleep(&delay,nullptr);continue;}
                     apply_seek();continue;
                 }
-                int16_t pcm[256*2]{};double speed=1;
+                float pcm[256*2]{};double speed=1;
                 int frames=transition?transition->render(*source,pcm,256,stop_):source->pull(pcm,256,rate_.load(),stop_);
                 if(frames<0){ok=false;break;}
                 if(frames==0){
@@ -1104,4 +1104,37 @@ void Engine::decode_main() {
     uint64_t gen=clock_.access([&](PlaybackClockState &c){c.freeze(now_ns());c.active=false;c.seeking=false;return c.generation;});
     finished_.store(true);
     if(exit_.load()!=kUser && listener_)listener_(listener_user_,ok?kEnded:kFailed,gen);
+}
+
+// Separate decoder and MediaStore open keep export seeks off the playback clock.
+bool decode_audio_clip(int fd,int64_t start,int64_t span,std::vector<int16_t>& out){
+    SystemDecode source;
+    source.fd=dup(fd);
+    if(source.fd<0 || !source.open() || (start && !source.seek(start*1000)))return false;
+    constexpr int rate=48000;
+    int total=int(span*rate/1000),done=0;
+    std::vector<float> samples(total*2);
+    std::atomic<bool> cancel{false};
+    // Container seeks land on packet boundaries. Trim to the captured frame.
+    int64_t skip=-1;
+    while(done<total){
+        auto *dst=samples.data()+done*2;
+        int n=source.pull(dst,std::min(256,total-done),rate,cancel);
+        if(n<0)return false;
+        if(!n)break;
+        if(skip<0){
+            int64_t delta=std::max<int64_t>(0,start*1000-source.first_media_us);
+            if(delta>10000000)return false;
+            skip=av_rescale(delta,rate,1000000);
+        }
+        int drop=int(std::min<int64_t>(skip,n));
+        skip-=drop;
+        if(drop && drop<n)std::memmove(dst,dst+drop*2,(n-drop)*2*sizeof(*dst));
+        done+=n-drop;
+    }
+    out.resize(done*2);
+    // Only the legacy share-card wire format requires signed 16-bit PCM.
+    for(int i=0;i<done*2;i++)
+        out[i]=int16_t(std::clamp(std::lround(samples[i]*32768.f),-32768L,32767L));
+    return done>0;
 }

@@ -1,5 +1,5 @@
 id = "official.lyric-postprocess"
-version = "1.1.4"
+version = "1.1.6"
 abi = 3
 type = "lyric-postprocess"
 entry = "plugin.so"

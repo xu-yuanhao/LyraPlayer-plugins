@@ -1,5 +1,5 @@
 id = "official.listening-chart"
-version = "1.0.0"
+version = "1.0.1"
 abi = 3
 type = "listening-chart"
 entry = "plugin.so"

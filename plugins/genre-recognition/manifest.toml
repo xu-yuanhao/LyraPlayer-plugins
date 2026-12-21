@@ -1,5 +1,5 @@
 id = "official.genre-recognition"
-version = "1.0.0"
+version = "1.0.1"
 abi = 3
 type = "genre-recognition"
 entry = "plugin.so"

@@ -14,7 +14,7 @@ struct AudioFeatureSettings {
 class AudioFeatureHistory {
   public:
     void reset(int rate, const AudioFeatureSettings &settings);
-    void feed(const int16_t *stereo, int frames, int64_t first_frame, int64_t output_frame = -1);
+    void feed(const float *stereo, int frames, int64_t first_frame, int64_t output_frame = -1);
     AudioFeatures sample(int64_t frame, bool *ready = nullptr) const;
     AudioFeatures sample_output(int64_t frame, bool *ready = nullptr) const;
     uint64_t epoch() const { return epoch_.load(std::memory_order_acquire); }

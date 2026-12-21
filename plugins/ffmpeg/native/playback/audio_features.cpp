@@ -42,7 +42,7 @@ void AudioFeatureHistory::reset(int rate, const AudioFeatureSettings &settings) 
         wide_[c].setup(std::clamp((double)settings.wide_hz, 200., rate * .35), rate);
     }
 }
-void AudioFeatureHistory::feed(const int16_t *stereo, int frames, int64_t first_frame, int64_t output_frame) {
+void AudioFeatureHistory::feed(const float *stereo, int frames, int64_t first_frame, int64_t output_frame) {
     if (output_frame < 0)
         output_frame = first_frame;
     if (!stereo || window_ < 1)
@@ -74,8 +74,8 @@ void AudioFeatureHistory::feed(const int16_t *stereo, int frames, int64_t first_
     auto lz1 = load(low_, false), lz2 = load(low_, true),
          wz1 = load(wide_, false), wz2 = load(wide_, true);
     for (int i = 0; i < frames; ++i) {
-      auto x = pair(stereo[i * 2] / -double(INT16_MIN),
-                    stereo[i * 2 + 1] / -double(INT16_MIN));
+      auto x = pair(stereo[i * 2],
+                    stereo[i * 2 + 1]);
       auto l = vaddq_f64(vmulq_f64(lb0, x), lz1),
            w = vaddq_f64(vmulq_f64(wb0, x), wz1);
       lz1 = vaddq_f64(vsubq_f64(vmulq_f64(lb1, x), vmulq_f64(la1, l)), lz2);
@@ -109,7 +109,7 @@ void AudioFeatureHistory::feed(const int16_t *stereo, int frames, int64_t first_
       // Sum channel powers independently: opposite-phase stereo must remain
       // audible to the analyzer.
       for (int c = 0; c < 2; ++c) {
-        double x = stereo[i * 2 + c] / 32768., l = low_[c].step(x),
+        double x = stereo[i * 2 + c], l = low_[c].step(x),
                w = wide_[c].step(x), m = w - l, h = x - w;
         sum_[0] += x * x;
         sum_[1] += l * l;

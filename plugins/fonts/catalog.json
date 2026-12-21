@@ -1,18 +1,18 @@
 {
   "id": "official.fonts",
   "title": "字体自定义",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "abi": 3,
   "platform": "android",
   "arch": "arm64-v8a",
   "capability": "font",
   "description": "可选的详细字体设置：推荐、导入、删除、字号和粗细。默认字体自动择优仍由主程序提供。",
   "tags": "字体 font typography 字号 粗细 导入 自定义",
-  "package": "official.fonts-1.1.2-android-arm64-v8a.zip",
+  "package": "official.fonts-1.1.3-android-arm64-v8a.zip",
   "urls": [
-    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/3060b730b799ddd75d357d395ef690e420859920/official.fonts-1.1.2-android-arm64-v8a.zip",
-    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/3060b730b799ddd75d357d395ef690e420859920/official.fonts-1.1.2-android-arm64-v8a.zip",
-    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/3060b730b799ddd75d357d395ef690e420859920/official.fonts-1.1.2-android-arm64-v8a.zip"
+    "https://gitee.com/please-call-me-xu-zong/LyraPlayer-plugins/raw/ac82367c68910c7e76dd0a3b8dd613fc832899cf/official.fonts-1.1.3-android-arm64-v8a.zip",
+    "https://raw.githubusercontent.com/xu-yuanhao/LyraPlayer-plugins/ac82367c68910c7e76dd0a3b8dd613fc832899cf/official.fonts-1.1.3-android-arm64-v8a.zip",
+    "https://gitlab.com/xu-yuanhao/lyraplayer-plugins/-/raw/ac82367c68910c7e76dd0a3b8dd613fc832899cf/official.fonts-1.1.3-android-arm64-v8a.zip"
   ],
   "author": "Xu YuanHao",
   "author_url": "https://github.com/xu-yuanhao",
